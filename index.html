@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chase Mathis | Data Analyst Portfolio</title>
+  <!-- Tailwind CSS CDN - always latest stable -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Tailwind custom theme (Slate/Indigo) -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            accent: {
+              DEFAULT: '#6366f1', // indigo-500
+              dark: '#818cf8',    // indigo-400
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <meta name="description" content="Chase Mathis | Data Analyst Portfolio — Data-driven growth. Fintech innovation.">
+</head>
+<body class="bg-slate-900 text-slate-100 font-sans antialiased">
+
+  <!-- HERO SECTION -->
+  <header class="relative z-10 overflow-hidden pb-8 md:pb-14 lg:pb-20">
+    <!-- Subtle grid pattern (background) -->
+    <div aria-hidden="true" class="absolute inset-0 transition-all pointer-events-none select-none">
+      <svg class="w-full h-full opacity-10" width="100%" height="100%">
+        <defs>
+          <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+            <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#334155" stroke-width="2"/>
+          </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#grid)" />
+      </svg>
+    </div>
+    <!-- Main hero content -->
+    <div class="relative max-w-4xl mx-auto pt-14 sm:pt-24 px-6 flex flex-col items-center text-center">
+      <!-- Swap in your name below -->
+      <h1 class="text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight text-white drop-shadow-sm mb-4">
+        Hi, I'm <span class="text-accent">Chase Mathis</span>
+      </h1>
+      <p class="text-xl sm:text-2xl md:text-2xl text-slate-200 max-w-2xl mx-auto mb-6 font-semibold">
+        Data Analyst specializing in <span class="text-accent-dark font-bold">turning raw data into product growth</span> and <span class="text-accent-dark font-bold">actionable insights</span> for high-impact teams.
+      </p>
+      <!-- Call-to-action buttons -->
+      <div class="flex flex-col sm:flex-row gap-4 mt-4">
+        <a href="#projects" class="inline-block rounded-md px-7 py-3 bg-accent hover:bg-accent-dark text-white font-semibold shadow-md transition">
+          View Projects
+        </a>
+        <a href="#contact" class="inline-block rounded-md px-7 py-3 border border-accent text-accent hover:bg-accent hover:text-white font-semibold transition">
+          Contact Me
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT CONTAINER -->
+  <main class="max-w-5xl mx-auto px-6 space-y-20 pb-16">
+
+    <!-- ABOUT & SKILLS SECTION -->
+    <section id="about" class="pt-4">
+      <div class="grid md:grid-cols-2 gap-8 items-center">
+        <!-- About (swap professional summary here) -->
+        <div>
+          <h2 class="text-2xl font-extrabold mb-2 tracking-tight text-white">About Me</h2>
+          <p class="text-slate-300 text-lg mb-3">
+            Data Analyst with <span class="text-accent font-semibold">6+ years</span> optimizing user journeys and retention at major scale, including Amazon. I specialize in transforming raw behavioral data into actionable Tableau insights using SQL, Databricks, and DBT.
+          </p>
+          <p class="text-slate-400">
+            Driven by a passion for <span class="text-accent-dark font-semibold">financial democratization</span> and <span class="text-accent-dark font-semibold">security</span>, I combine rigorous experimentation with advanced studies in Computer Science and Cybersecurity to deliver impact for fintech teams.
+            <!-- Replace this paragraph text with your own story -->
+          </p>
+        </div>
+        <!-- Skills Grid (edit/add skills as needed) -->
+        <div>
+          <h3 class="text-xl font-bold mb-1 text-white">Technical Skills</h3>
+          <div class="grid grid-cols-2 gap-4 text-slate-200 mt-4">
+            <div>
+              <h4 class="font-semibold text-accent mb-1">Languages & Frameworks</h4>
+              <ul class="list-disc list-inside text-slate-300 text-sm">
+                <li>SQL (Adv. opt., joins, CTEs)</li>
+                <li>DBT (Data Build Tool)</li>
+                <li>Python (Pandas, NumPy)</li>
+              </ul>
+            </div>
+            <div>
+              <h4 class="font-semibold text-accent mb-1">Platforms & Infra</h4>
+              <ul class="list-disc list-inside text-slate-300 text-sm">
+                <li>Databricks, Snowflake</li>
+                <li>Data Warehousing</li>
+                <li>ETL/ELT Pipelines</li>
+              </ul>
+            </div>
+            <div>
+              <h4 class="font-semibold text-accent mb-1">Analytics & BI</h4>
+              <ul class="list-disc list-inside text-slate-300 text-sm">
+                <li>Amplitude, Tableau</li>
+                <li>Google Data Studio</li>
+                <li>Power BI</li>
+              </ul>
+            </div>
+            <div>
+              <h4 class="font-semibold text-accent mb-1">Methodologies</h4>
+              <ul class="list-disc list-inside text-slate-300 text-sm">
+                <li>A/B Testing & Exp.</li>
+                <li>Statistical Analysis</li>
+                <li>KPI Dashboards</li>
+                <li>Predictive Modeling</li>
+                <li>Agile/Scrum</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE TIMELINE SECTION -->
+    <section id="experience" class="pt-2">
+      <h2 class="text-2xl font-extrabold mb-12 text-white text-center">Professional Experience</h2>
+      <div class="relative pl-6">
+        <!-- Vertical line -->
+        <span class="absolute left-2 top-0 bottom-0 w-1 bg-gradient-to-b from-accent/80 via-accent/10 to-transparent rounded-full"></span>
+
+        <!-- Experience item 1 -->
+        <div class="relative mb-12">
+          <span class="absolute left-0 top-2 mt-0.5 w-5 h-5 bg-accent border-4 border-slate-900 rounded-full shadow"></span>
+          <div class="ml-10">
+            <h3 class="text-lg font-bold text-accent mb-0.5">
+              Data Analyst / Analytics Consultant
+              <span class="text-slate-300 font-medium ml-2">| Altus Analytics &amp; Operations</span>
+            </h3>
+            <span class="text-sm text-slate-400 font-mono">2023 &ndash; Present</span>
+            <ul class="list-disc ml-6 mt-2 space-y-1 text-slate-200 text-sm">
+              <li>
+                <span class="font-semibold text-accent-dark">14% increase</span> in user retention by monitoring user behavior flows in Amplitude and optimizing customer journeys across digital touchpoints.
+              </li>
+              <li>
+                Built advanced Tableau dashboards for exec-level KPIs, accelerating data-driven decisions.
+              </li>
+              <li>
+                Streamlined data pipelines via Databricks &amp; DBT, <span class="font-semibold text-accent-dark">reducing dashboard load times by 25%</span>.
+              </li>
+              <li>
+                Embedded with cross-functional squads as a reliable data partner, directly influencing the core product roadmap.
+              </li>
+            </ul>
+          </div>
+        </div>
+        <!-- Experience item 2 -->
+        <div class="relative mb-12">
+          <span class="absolute left-0 top-2 mt-0.5 w-5 h-5 bg-accent border-4 border-slate-900 rounded-full shadow"></span>
+          <div class="ml-10">
+            <h3 class="text-lg font-bold text-accent mb-0.5">
+              Data &amp; Operations Specialist
+              <span class="text-slate-300 font-medium ml-2">| Amazon</span>
+            </h3>
+            <span class="text-sm text-slate-400 font-mono">2019 &ndash; 2025</span>
+            <ul class="list-disc ml-6 mt-2 space-y-1 text-slate-200 text-sm">
+              <li>
+                Designed and executed rigorous A/B testing for high-traffic customer segments, driving <span class="font-semibold text-accent-dark">18% boost</span> in conversions.
+              </li>
+              <li>
+                Leveraged advanced SQL to extract, clean, and analyze large-scale customer LTV and churn data.
+              </li>
+              <li>
+                Identified bottlenecks and scaled delivery infrastructure through data-driven workflow analysis.
+              </li>
+              <li>
+                Created weekly high-impact reports distilling operational metrics for cross-functional leadership.
+              </li>
+            </ul>
+          </div>
+        </div>
+        <!-- Experience item 3 / Education -->
+        <div class="relative">
+          <span class="absolute left-0 top-2 mt-0.5 w-5 h-5 bg-accent border-4 border-slate-900 rounded-full shadow"></span>
+          <div class="ml-10">
+            <h3 class="text-lg font-bold text-accent mb-0.5">
+              B.S. Computer Science &amp; Cybersecurity
+              <span class="text-slate-300 font-medium ml-2">| Western Governors University</span>
+            </h3>
+            <span class="text-sm text-slate-400 font-mono">Expected July 2026</span>
+            <ul class="list-disc ml-6 mt-2 space-y-1 text-slate-200 text-sm">
+              <li>Advanced Data Management (SQL), Data Structures and Algorithms</li>
+              <li>Applied Probability &amp; Statistics, Information Security Foundations</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS GRID SECTION -->
+    <section id="projects" class="pt-2">
+      <h2 class="text-2xl font-extrabold mb-10 text-white text-center">Selected Projects</h2>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <!-- Project 1 -->
+        <div class="bg-slate-800 border border-slate-700 rounded-xl shadow-lg hover:shadow-xl transition hover:scale-[1.025] flex flex-col">
+          <div class="flex-1 p-6 pb-3">
+            <h3 class="text-xl font-semibold text-accent">Data Visualization &amp; Analytics Dashboard</h3>
+            <p class="text-slate-300 mt-2 text-sm">
+              Interactive dashboard for real-time KPI tracking and user engagement analytics. Optimized data aggregation and clean feeds for seamless, low-latency visual reporting.
+            </p>
+          </div>
+          <div class="px-6 pb-5 flex items-end">
+            <a href="https://github.com/ChaseAMathis-droid/data-visualization-dashboard" target="_blank" rel="noopener" class="inline-flex items-center text-accent hover:text-accent-dark font-semibold transition">
+              <svg class="w-5 h-5 mr-1" fill="currentColor" viewBox="0 0 24 24"><path d="M12 .5C5.73.5.5 5.73.5 12A11.5 11.5 0 0012 23.5c6.27 0 11.5-5.23 11.5-11.5A11.5 11.5 0 0012 .5zm6.693 8.242l-6.946 7.023c-.183.185-.414.274-.646.274s-.463-.09-.646-.274l-3.588-3.628a.906.906 0 010-1.279.911.911 0 011.287 0l2.94 2.988 6.3-6.375a.911.911 0 011.287 0c.335.353.335.926 0 1.279z"/></svg>
+              View on GitHub
+            </a>
+          </div>
+        </div>
+        <!-- Project 2 -->
+        <div class="bg-slate-800 border border-slate-700 rounded-xl shadow-lg hover:shadow-xl transition hover:scale-[1.025] flex flex-col">
+          <div class="flex-1 p-6 pb-3">
+            <h3 class="text-xl font-semibold text-accent">Fintech Wealth Application Prototype</h3>
+            <p class="text-slate-300 mt-2 text-sm">
+              Simulated micro-investing &amp; asset tracking webapp using React and TypeScript. Modeled data flows to mirror retail investment features, prioritizing intuitive UX and state management.
+            </p>
+          </div>
+          <div class="px-6 pb-5 flex items-end">
+            <a href="https://github.com/ChaseAMathis-droid/react-typescript-wealth-app" target="_blank" rel="noopener" class="inline-flex items-center text-accent hover:text-accent-dark font-semibold transition">
+              <svg class="w-5 h-5 mr-1" fill="currentColor" viewBox="0 0 24 24"><path d="M12 .5C5.73.5.5 5.73.5 12A11.5 11.5 0 0012 23.5c6.27 0 11.5-5.23 11.5-11.5A11.5 11.5 0 0012 .5zm6.693 8.242l-6.946 7.023c-.183.185-.414.274-.646.274s-.463-.09-.646-.274l-3.588-3.628a.906.906 0 010-1.279.911.911 0 011.287 0l2.94 2.988 6.3-6.375a.911.911 0 011.287 0c.335.353.335.926 0 1.279z"/></svg>
+              View on GitHub
+            </a>
+          </div>
+        </div>
+        <!-- Project 3 -->
+        <div class="bg-slate-800 border border-slate-700 rounded-xl shadow-lg hover:shadow-xl transition hover:scale-[1.025] flex flex-col">
+          <div class="flex-1 p-6 pb-3">
+            <h3 class="text-xl font-semibold text-accent">Home-Lab Guardian (Security &amp; Data Infra)</h3>
+            <p class="text-slate-300 mt-2 text-sm">
+              Local home-lab monitoring system for network metrics and secure data pipelines. Demonstrates foundational cybersecurity and data governance in a distributed IoT setting.
+            </p>
+          </div>
+          <div class="px-6 pb-5 flex items-end">
+            <a href="https://github.com/ChaseAMathis-droid/home-lab-guardian" target="_blank" rel="noopener" class="inline-flex items-center text-accent hover:text-accent-dark font-semibold transition">
+              <svg class="w-5 h-5 mr-1" fill="currentColor" viewBox="0 0 24 24"><path d="M12 .5C5.73.5.5 5.73.5 12A11.5 11.5 0 0012 23.5c6.27 0 11.5-5.23 11.5-11.5A11.5 11.5 0 0012 .5zm6.693 8.242l-6.946 7.023c-.183.185-.414.274-.646.274s-.463-.09-.646-.274l-3.588-3.628a.906.906 0 010-1.279.911.911 0 011.287 0l2.94 2.988 6.3-6.375a.911.911 0 011.287 0c.335.353.335.926 0 1.279z"/></svg>
+              View on GitHub
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- CONTACT & FOOTER -->
+  <footer id="contact" class="border-t border-slate-700 bg-slate-950 px-6 py-12 mt-16">
+    <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-10">
+
+      <!-- Contact Info & Social -->
+      <div>
+        <h3 class="text-xl font-bold text-white mb-3">Let's Connect</h3>
+        <p class="text-slate-300 mb-6">Open to consulting and new opportunities.<br>Reach out via social/professional links below:</p>
+        <div class="flex flex-row space-x-5 mb-8">
+          <!-- LinkedIn (edit link below) -->
+          <a href="https://www.linkedin.com/in/chasemathis" target="_blank" rel="noopener" aria-label="LinkedIn" class="hover:text-accent transition">
+            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M19.1 3H4.89A1.89 1.89 0 003 4.89v14.22A1.89 1.89 0 004.89 21h14.22A1.89 1.89 0 0021 19.11V4.89A1.89 1.89 0 0019.11 3zM8.55 17.17H5.68v-6.77h2.87zm-1.43-7.76a1.53 1.53 0 111.53-1.53 1.53 1.53 0 01-1.53 1.53zM18.32 17.17h-2.87v-3c0-.71-.01-1.62-1-1.62s-1.15.78-1.15 1.57v3h-2.87v-6.77h2.76v.93h.04a3 3 0 012.68-1.45c2.87 0 3.4 1.89 3.4 4.37z"/></svg>
+          </a>
+          <!-- GitHub (edit link below) -->
+          <a href="https://github.com/ChaseAMathis-droid" target="_blank" rel="noopener" aria-label="GitHub" class="hover:text-accent transition">
+            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.484 2 12.021c0 4.428 2.865 8.192 6.839 9.528.5.092.682-.217.682-.482 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.155-1.11-1.464-1.11-1.464-.908-.621.069-.609.069-.609 1.004.071 1.532 1.032 1.532 1.032.892 1.53 2.341 1.088 2.91.833.092-.646.35-1.087.636-1.338-2.22-.253-4.555-1.112-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.104-.253-.447-1.273.098-2.653 0 0 .84-.27 2.75 1.025A9.543 9.543 0 0112 6.844a9.493 9.493 0 012.5.337c1.91-1.295 2.749-1.025 2.749-1.025.546 1.38.203 2.4.1 2.653.64.7 1.029 1.595 1.029 2.688 0 3.849-2.337 4.695-4.565 4.944.359.309.678.919.678 1.852 0 1.337-.012 2.419-.012 2.749 0 .267.18.58.688.482C19.138 20.209 22 16.448 22 12.021 22 6.484 17.523 2 12 2z"/></svg>
+          </a>
+          <!-- Email (edit mailto) -->
+          <a href="mailto:chasealexandarmathis@proton.com" class="hover:text-accent transition" aria-label="Email">
+            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M4 4h16v16H4z" fill="none"/><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 2v.01L12 13 4 6.01V6h16zm0 12H4V8.77l7.29 6.79a1 1 0 001.42 0L20 8.77V18z"/></svg>
+          </a>
+        </div>
+        <!-- Quick-contact listing (optional) -->
+        <div class="text-sm text-slate-500 space-y-1 leading-6 select-text">
+          <div><span class="font-semibold text-accent-dark">Location:</span> Palm Bay, FL</div>
+          <div><span class="font-semibold text-accent-dark">Email:</span> chasealexandarmathis@proton.com</div>
+          <div><span class="font-semibold text-accent-dark">Phone:</span> (407) 607-8725</div>
+        </div>
+      </div>
+
+      <!-- Contact Form UI (non-functional) -->
+      <form class="bg-slate-900/60 border border-slate-800 rounded-xl shadow-lg p-7 flex flex-col gap-4 w-full max-w-md mx-auto">
+        <h4 class="text-lg font-semibold mb-2 text-white">Contact Form</h4>
+        <label class="block">
+          <span class="text-slate-400 text-xs uppercase font-bold tracking-widest mb-1">Name</span>
+          <input type="text" disabled placeholder="Your name" class="w-full mt-1 rounded border border-slate-700 bg-slate-800 text-white px-3 py-2 focus:ring-2 focus:ring-accent/50 outline-none disabled:bg-slate-800/60" />
+        </label>
+        <label class="block">
+          <span class="text-slate-400 text-xs uppercase font-bold tracking-widest mb-1">Email</span>
+          <input type="email" disabled placeholder="you@email.com" class="w-full mt-1 rounded border border-slate-700 bg-slate-800 text-white px-3 py-2 focus:ring-2 focus:ring-accent/50 outline-none disabled:bg-slate-800/60" />
+        </label>
+        <label class="block">
+          <span class="text-slate-400 text-xs uppercase font-bold tracking-widest mb-1">Message</span>
+          <textarea rows="3" disabled placeholder="Write your message..." class="w-full mt-1 rounded border border-slate-700 bg-slate-800 text-white px-3 py-2 focus:ring-2 focus:ring-accent/50 outline-none disabled:bg-slate-800/60"></textarea>
+        </label>
+        <button disabled class="inline-block rounded-md bg-accent text-white px-6 py-2 mt-2 font-semibold cursor-not-allowed opacity-60">
+          Send Message
+        </button>
+        <p class="text-xs text-slate-400 mt-1">*This form is a visual demo. For a response, please use my email above.</p>
+      </form>
+    </div>
+    <div class="mt-12 text-center text-xs text-slate-600 tracking-wide">
+      &copy; <span id="year"></span> Chase Mathis &mdash; Data Analyst Portfolio
+    </div>
+    <script>
+      // Dynamic copyright year
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </footer>
+
+</body>
+</html>
